@@ -42,19 +42,19 @@ Monogamous characters:
 * Melpomene
 * Inez
 * Zephaniah (He only shows up at the start of the conversation if you are romancing hi, but he will leave and get annoyed at Dibbi.)
-* Dibby (You can tell Dibby to leave you alone; they still choose to stay, but you can trick them into leaving. You gain approval with Sylvie if you get Dibby to leave. Inez and Melpomen do not care if Dibby stays or leaves.)
+* Dibbi (You can tell Dibby to leave you alone; they still choose to stay, but you can trick them into leaving. You gain approval with Sylvie if you get Dibbi to leave. Inez and Melpomen do not care if Dibbi stays or leaves.)
 
 **Table 2:**
 * Volkan
 * Jude
 * Zephaniah (He only shows up at the start of the conversation if you are romancing him, but he will leave and get annoyed at Dibbi.)
-* Dibby (You can tell Dibby to leave you alone; they still choose to stay, but you can trick them into leaving. If you get Dibby to leave, Jude thinks it's mean, and you lose approval with her. You gain approval with Volkan if you get Dibby to leave.)
+* Dibbi (You can tell Dibbi to leave you alone; they still choose to stay, but you can trick them into leaving. If you get Dibby to leave, Jude thinks it's mean, and you lose approval with her. You gain approval with Volkan if you get Dibbi to leave.)
 
 **Table 3:**
 * Player
 * Whoever the player invites
 * Dibby
-* Zephaniah (He only shows up on the last day; you can't speak to anyone else at the table except for Zephaniah. If you get Dibby to leave, you get super high approval) (Does not show up in the lunch room. Unless you are romancing him.)
+* Zephaniah (He only shows up on the last day; you can't speak to anyone else at the table except for Zephaniah. If you get Dibbi to leave, you get super high approval) (Does not show up in the lunch room. Unless you are romancing him.)
 
 
 ## Response Times
@@ -68,7 +68,7 @@ Monogamous characters:
 * Volkan (Doesn't get upset but is a bit of an asshole about it) (If you are friends with one of Volkan's friends, then he is not upset, if you build your friendship with someone they are not friends with, then they'll be upset that you took so long to talk to them).
 
 **Characters who don't get upset if you take too long:**
-* Dibby
+* Dibbi
 * Jude
 * Melpomene
 
