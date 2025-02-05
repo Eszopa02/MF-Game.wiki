@@ -16,3 +16,5 @@ Anticipated Starting Date - April 5th, 2025
 
 **Art Deadlines:**
 Anticipated Starting Date - April 5th, 2025
+
+Expected Completion: Start of September
