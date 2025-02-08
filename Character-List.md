@@ -1,17 +1,17 @@
 # Character List
 
-* Werewolf - Jude
-* Shapeshifter - Volkan
-* Slime - Dibbi
-* Fae - Sylvie
-* Banshee - Inez
-* Invisible Man/Ghost - Zephaniah
-* Masked Man - Melpomene
+* [Werewolf - Jude](https://github.com/Eszopa02/MF-Game/wiki/Jude)
+* [Shapeshifter - Volkan](https://github.com/Eszopa02/MF-Game/wiki/Volkan)
+* [Slime - Dibbi](https://github.com/Eszopa02/MF-Game/wiki/Dibbi)
+* [Fae - Sylvie](https://github.com/Eszopa02/MF-Game/wiki/Sylvie)
+* [Banshee - Inez](https://github.com/Eszopa02/MF-Game/wiki/Inez)
+* [Invisible Man/Ghost - Zephaniah](https://github.com/Eszopa02/MF-Game/wiki/Zephaniah)
+* [Masked Man - Melpomene](https://github.com/Eszopa02/MF-Game/wiki/Melpomene)
 
 
 
 ***
-## Werewolf - Jude
+## [Werewolf - Jude](https://github.com/Eszopa02/MF-Game/wiki/Jude)
 
 * **Concept Art:**
 
@@ -30,7 +30,7 @@
 * **Backstory:**
 
 ***
-## Shapeshifter - Volkan
+## [Shapeshifter - Volkan](https://github.com/Eszopa02/MF-Game/wiki/Volkan)
 
 * **Concept Art:**
 
@@ -49,7 +49,7 @@
 * **Backstory:**
 
 ***
-## Slime - Dibbi
+## [Slime - Dibbi](https://github.com/Eszopa02/MF-Game/wiki/Dibbi)
 
 * **Concept Art:**
 
@@ -69,7 +69,7 @@
 
 
 ***
-## Fae - Sylvie
+## [Fae - Sylvie](https://github.com/Eszopa02/MF-Game/wiki/Sylvie)
 
 **Concept Art:**
 
@@ -89,7 +89,7 @@
 
 
 ***
-## Banshee - Inez
+## [Banshee - Inez](https://github.com/Eszopa02/MF-Game/wiki/Inez)
 
 * **Concept Art:**
 
@@ -108,7 +108,7 @@
 * **Backstory:**
 
 ***
-## Invisible Man/Ghost - Zephaniah
+## [Invisible Man/Ghost - Zephaniah](https://github.com/Eszopa02/MF-Game/wiki/Zephaniah)
 
 * **Concept Art:** Glasses change shape based on expression (angry, sad, happy)
 
@@ -127,7 +127,7 @@
 * **Backstory:**
 
 ***
-## Masked Man - Melpomene
+## [Masked Man - Melpomene](https://github.com/Eszopa02/MF-Game/wiki/Melpomene)
 
 * **Concept Art:** Theater mask, design could be based on depictions of the Greek muse of the same name?
 
