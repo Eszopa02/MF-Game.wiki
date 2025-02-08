@@ -76,3 +76,4 @@ Monogamous characters:
 
 * If you get maximum approval from a character, you can no longer lose approval from them.
 * If needed, we can add the opportunity to gain positive relationship points by interacting with the character's friends.
+* Your relationship can reach a negative, but there is an event when you reach a really low score that can boost your relationship. 
