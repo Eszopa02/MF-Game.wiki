@@ -1,1 +1,1 @@
-TBA
+The first character you meet is Dibby; they are the easiest to romance and the facility's tour guides. No matter what you do your approval will always be high. You can be mean to them as much as you want, but they won't upset you. They think it's hilarious when you insult them. Dibbi is down to escape from day one, but you need another character's assistance to escape. 
