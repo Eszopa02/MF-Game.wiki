@@ -16,7 +16,9 @@
 
 
 * (Climax event should be the escape plan)
-* Eventual escape from Monster Prison, where you marry your chosen and live happily ever after. Differently endings depending on chosen romance.
+* Eventual escape from Monster Prison, where you marry your chosen and live happily ever after. Different endings depend on the chosen romance.
+* If enough characters hate you then your escape attempt is unsuccessful. 
+* If you make a mistake and it looks like you're going to be unsuccessful, you can sacrifice yourself (Only if you have all seven and you miss a certain action). Unlocks a sad romance scene. You can also have the option to sacrifice the one you have the highest approval with. 
 
 ## Story Ideas
 
